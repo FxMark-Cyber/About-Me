@@ -15,7 +15,7 @@ Cybersecurity major and Financial Management minor at Old Dominion University. I
 - CompTIA Security+ (in progress)
 
 ## Projects
-- [Azure Sentinel SIEM Lab](Azure-Sentinel-SIEM-Lab): home SOC lab that detects and maps real attacks with Microsoft Sentinel and KQL
+- [Azure Sentinel SIEM Lab](https://github.com/FxMark-Cyber/Azure-Sentinel-SIEM-Lab): home SOC lab that detects and maps real attacks with Microsoft Sentinel and KQL
 - [Active Directory Lab](): Windows Server 2022 domain controller with users, groups, and delegated password resets
 
 ## Languages and tools
