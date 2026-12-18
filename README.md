@@ -13,15 +13,16 @@ Cybersecurity major and Financial Management minor at Old Dominion University. I
 - DoD Intro to the Risk Management Framework
 - IC3 GS6 Level 2
 - CompTIA Security+ (in progress)
+- AWS Cloud Practioner
 
 ## Projects
 - [Azure Sentinel SIEM Lab](https://github.com/FxMark-Cyber/Azure-Sentinel-SIEM-Lab): home SOC lab that detects and maps real attacks with Microsoft Sentinel and KQL
 - [Active Directory Lab](): Windows Server 2022 domain controller with users, groups, and delegated password resets
 
 ## Languages and tools
-Languages: KQL, Linux/Bash, SQL, 
-Security: Active Directory, Group Policy, Zero Trust Architecture, Risk Management, Log Analytics, Microsoft Sentinel (SIEM), CTFs
-Tools: Azure, VirtualBox, Windows Server
+Languages: KQL, Linux/Bash, SQL   
+Security: Active Directory, Group Policy, Zero Trust Architecture, Risk Management, Log Analytics, Microsoft Sentinel (SIEM), CTFs | 
+Tools: AWS, Azure, VirtualBox, Windows Server | 
 Currently Developing: CTF and Python
 
 ## Connect
